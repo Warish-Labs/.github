@@ -1,77 +1,122 @@
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Warish-Labs/.github/main/assets/logo.png" width="140" alt="Warish Labs Logo"/>
+<img src="./Logo.gif" width="180" alt="Warish Labs Logo"/>
 
 # Warish Labs
 
-### Building modern web applications, AI-powered products, and developer tools.
+### Building Modern Software. Empowering Digital Innovation.
 
-[Website](https://warishlabs.in) • [GitHub](https://github.com/Warish-Labs)
+<p align="center">
+  <a href="https://warishlabs.in">
+    <img src="https://img.shields.io/badge/Website-warishlabs.in-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Warish-Labs">
+    <img src="https://img.shields.io/badge/GitHub-Warish--Labs-181717?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+<p align="center">
+Software Studio • Open Source • AI • Cloud • Web Technologies
+</p>
 
 </div>
 
 ---
 
-## 🚀 About
+# 👋 Welcome
 
-Warish Labs is a software studio focused on building modern, scalable, and user-centric digital products. We specialize in full-stack web development, AI-powered applications, automation, and open-source developer tools.
+**Warish Labs** is a technology studio focused on creating high-quality software, modern web experiences, AI-powered solutions, developer tools, and scalable digital platforms.
+
+We believe software should be fast, reliable, beautifully designed, and built with long-term maintainability in mind.
+
+Our goal is to build products that combine thoughtful engineering, exceptional user experience, and practical innovation.
 
 ---
 
-## 🛠️ Tech Stack
+# 🚀 What We Do
+
+- 🌐 Modern Web Applications
+- 🤖 Artificial Intelligence Solutions
+- ☁️ Cloud-Native Applications
+- ⚡ Full-Stack Development
+- 📱 Responsive User Experiences
+- 🔒 Secure Backend Systems
+- 🛠 Developer Tools
+- 📦 Open Source Software
+- ⚙️ Workflow Automation
+- 📈 Scalable Software Architecture
+
+---
+
+# 🛠 Technology Stack
+
+<div align="center">
 
 ### Frontend
 
-- React
-- Next.js
-- TypeScript
-- Tailwind CSS
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css"/>
 
 ### Backend
 
-- Node.js
-- Express
-- Python
-- Django
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,django"/>
 
 ### Database
 
-- PostgreSQL
-- MongoDB
-- Redis
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql"/>
 
-### Cloud
+### Cloud & DevOps
 
-- Vercel
-- Render
-- Cloudinary
-- Supabase
+<img src="https://skillicons.dev/icons?i=docker,vercel,cloudflare,git,github,vscode"/>
+
+</div>
 
 ---
 
-## 📦 Products
+# 🎯 Vision
 
-- 🚀 Festoryx
-- 🛒 CartNest
-- 📰 BlueBlog
-- 🌐 Warish Labs Website
+To build software that simplifies complex problems, enables innovation, and delivers meaningful digital experiences for businesses, developers, and users worldwide.
 
 ---
 
-## 🌍 Mission
+# 💙 Our Values
 
-We build software that solves real-world problems through thoughtful engineering and exceptional user experiences.
+- Engineering Excellence
+- Performance First
+- User-Centered Design
+- Open Collaboration
+- Continuous Learning
+- Clean Architecture
+- Long-Term Maintainability
+- Transparency & Innovation
 
 ---
 
-## 🤝 Open Source
+# 🌍 Open Source
 
-We believe in building in public and contributing back to the developer community through open-source projects.
+We actively support the open-source ecosystem by building reusable tools, sharing knowledge, and contributing to projects that help developers create better software.
+
+---
+
+# 🤝 Collaboration
+
+We're always excited to collaborate with developers, designers, students, startups, and organizations passionate about building impactful technology.
 
 ---
 
 <div align="center">
 
-Made with ❤️ by Warish Labs
+### 🌐 Visit Us
+
+**https://warishlabs.in**
+
+---
+
+### Building the future, one commit at a time.
+
+<img src="./Logo.gif" width="80"/>
+
+**© Warish Labs**
 
 </div>
+
